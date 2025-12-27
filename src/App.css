@@ -1,0 +1,105 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background: #111;
+  padding: 20px;
+}
+
+.admin-sidebar .logo {
+  margin-bottom: 30px;
+}
+
+.admin-sidebar a {
+  display: block;
+  color: #aaa;
+  margin: 15px 0;
+  text-decoration: none;
+}
+
+.admin-sidebar a.active {
+  color: #fff;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 30px;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #222;
+}
+
+button {
+  margin-right: 8px;
+  padding: 6px 10px;
+}
+
+button.danger {
+  background: red;
+  color: white;
+}
+.event-form input,
+.event-form textarea,
+.settings-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: #111;
+  border: 1px solid #222;
+  color: #fff;
+}
+
+.event-form textarea {
+  height: 100px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.modal-actions {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.settings-box {
+  max-width: 400px;
+}

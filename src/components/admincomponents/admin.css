@@ -1,0 +1,215 @@
+/* ===== ADMIN LAYOUT ===== */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #000 0%, #050505 100%);
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== SIDEBAR ===== */
+.admin-sidebar {
+  width: 240px;
+  background: #0f0f0f;
+  padding: 24px 20px;
+  border-right: 1px solid #1f1f1f;
+}
+
+.admin-sidebar h2 {
+  margin-bottom: 32px;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.admin-sidebar a {
+  display: block;
+  color: #aaa;
+  padding: 12px 12px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+/* ===== MAIN CONTENT ===== */
+.admin-main {
+  flex: 1;
+  padding: 32px;
+}
+
+.admin-main h1 {
+  margin-bottom: 6px;
+  font-size: 28px;
+}
+
+.dashboard-subtitle {
+  color: #9a9a9a;
+  margin-bottom: 28px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(145deg, #111, #0b0b0b);
+  padding: 22px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  border: 1px solid #1f1f1f;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #bdbdbd;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* ===== TABLE ===== */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: #0f0f0f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  border-bottom: 1px solid #1f1f1f;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #151515;
+  color: #bdbdbd;
+  font-weight: 600;
+}
+
+.admin-table tr:hover td {
+  background: #161616;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 7px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button.danger {
+  background: #e53935;
+  color: #fff;
+}
+
+button.danger:hover {
+  background: #ff4d4d;
+}
+
+/* ===== FORMS ===== */
+.event-form input,
+.event-form textarea {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 10px;
+  background: #0f0f0f;
+  border: 1px solid #1f1f1f;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.event-form textarea {
+  height: 100px;
+  resize: none;
+}
+
+/* ===== SETTINGS CARD ===== */
+.settings-card {
+  background: #0f0f0f;
+  padding: 22px;
+  border-radius: 12px;
+  max-width: 420px;
+  border: 1px solid #1f1f1f;
+}
+
+.settings-card h3 {
+  margin-bottom: 16px;
+}
+
+.settings-card label {
+  display: block;
+  margin-bottom: 12px;
+  color: #bdbdbd;
+}
+
+.settings-card input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 9px;
+  background: #000;
+  border: 1px solid #1f1f1f;
+  color: #fff;
+  border-radius: 6px;
+}
+
+/* ===== EVENT ACTION BUTTONS ===== */
+.admin-table td {
+  vertical-align: middle;
+}
+
+.admin-table td:last-child {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ===== MODAL ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #0f0f0f;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #1f1f1f;
+}
